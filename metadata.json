@@ -1,0 +1,6 @@
+{
+  "name": "Oakhaven Dairy",
+  "description": "Pasture-raised milk dairy storefront, morning glass-bottle doorstep subscriptions, and farm yield & delivery route ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
